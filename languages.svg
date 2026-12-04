@@ -134,13 +134,13 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3572A5; 
-  width: 80.175%;
+  width: 80.172%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
   width: 4.014%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 3.323%;
+  width: 3.322%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
   width: 2.854%;
@@ -170,7 +170,7 @@ div.ellipsis {
   width: 0.275%;
 " class="progress-item"></span><span style="
   background-color: #44a51c; 
-  width: 0.211%;
+  width: 0.214%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
   width: 0.187%;
